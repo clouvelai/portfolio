@@ -16,7 +16,7 @@ export default function PinGate({ onUnlock }) {
         document.title = 'Learn AI · Samuel Clark'
         inputs.current[0]?.focus()
         return () => {
-            document.title = 'Samuel Clark · AI engineer'
+            document.title = 'Samuel Clark · Director of AI'
         }
     }, [])
 

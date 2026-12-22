@@ -3,20 +3,20 @@
 
 export const profile = {
     name: 'Samuel Clark',
-    role: 'AI engineer',
+    role: 'Director of AI, Trivelta',
     location: 'Boston',
     email: 'samuelmacarthurclark@gmail.com',
     linkedin: 'https://www.linkedin.com/in/samclark77/',
     github: 'https://github.com/clouvelai',
     resume: '/Samuel_Clark_CV_2025.pdf',
-    availability: 'Open to senior IC and leadership roles in AI, spring 2027',
+    availability: 'Always up for a conversation about agents, evals and AI infrastructure',
 }
 
 export const stats = [
     { value: 'Billions', label: 'of predictions a day on the model monitoring platform I scaled at DataRobot' },
     { value: '15 → 250', label: 'engineers, as DataRobot grew from 65 to 1,400 people' },
-    { value: '25', label: 'engineers led across distributed teams of senior ICs and managers' },
-    { value: '7', label: 'interactive field guides on how language models actually work' },
+    { value: '10 yrs', label: 'at DataRobot, from data ingestion lead to Director of Engineering' },
+    { value: '20k+', label: 'Reddit posts read and scored by Clouvel\u2019s discovery agent' },
 ]
 
 export const overtad = {
@@ -92,8 +92,46 @@ export const rfh = {
     stack: ['Protocol design', 'Python', 'Starlette', 'httpx', 'x402', 'Ed25519'],
 }
 
-export const guidesFeature = {
+export const clouvel = {
     index: '03',
+    name: 'Clouvel',
+    kicker: 'Multi-agent illustrator',
+    status: 'Live · paints daily',
+    tagline: 'An AI illustrator that reads Reddit and paints what it finds.',
+    url: 'https://clouvel.ai/',
+    studio: 'https://clouvel.ai/clouvel-agent',
+    body: [
+        'Clouvel is a small team of agents with taste. A discovery agent reads Reddit and scores each post for mood, topic and artistic potential. The strongest are distilled into a concept, then painted as an impressionist-style illustration.',
+        'Each piece lands in a public gallery, credited to the thread that inspired it, and visitors can commission a painting from any promoted post. The pipeline runs unattended in production, every day.',
+    ],
+    stats: [
+        { value: '20,768', label: 'posts scanned' },
+        { value: '2,623', label: 'promoted for their potential' },
+        { value: '1 a day', label: 'new painting published' },
+    ],
+    statsNote: 'From Clouvel Studio, December 22, 2026',
+    pipeline: [
+        { step: 'Discover', detail: 'Scan subreddits and score each post for mood, topic and potential.' },
+        { step: 'Distill', detail: 'Turn the winning thread into a title, a theme and a visual concept.' },
+        { step: 'Paint', detail: 'Generate an impressionist-style illustration from the concept.' },
+        { step: 'Publish', detail: 'Add it to the gallery, credited to its source thread.' },
+    ],
+    scored: [
+        { title: 'Spraying water at tree frog', sub: 'r/BeAmazed', potential: '8.0' },
+        { title: 'I pulled the most unhinged range ball today', sub: 'r/golf', potential: '8.0' },
+        { title: 'This bird that is on my slice of bread.', sub: 'r/mildlyinteresting', potential: '8.0' },
+        { title: 'Romantic moment interrupted by an uninvited guest', sub: 'r/funny', potential: '8.0' },
+    ],
+    painted: {
+        title: 'The Pie That Chose Beauty Over Easy Serving',
+        sub: 'r/Baking',
+        caption: 'A Thanksgiving baker turns humble apples into an edible sunset, gorgeous enough to admire, stubborn enough to resist the knife.',
+    },
+    stack: ['Python', 'LangChain', 'OpenAI', 'Reddit API', 'Postgres', 'Redis', 'Railway'],
+}
+
+export const guidesFeature = {
+    index: '04',
     name: 'Learn AI',
     kicker: 'Field guides',
     status: 'Private preview',
@@ -127,7 +165,6 @@ export const builds = [
 ]
 
 export const more = [
-    { name: 'Clouvel', note: 'Multi-agent system that finds the art in Reddit threads and paints it', href: 'https://clouvel.ai/' },
     { name: 'Merilane', note: 'Recommend-only underwriting for subscription wrong-charge tickets', href: 'https://merilane.io/' },
     { name: 'Oiseau', note: 'A generative golf broadcast played by an agent', href: 'https://oiseau.dev' },
 ]
@@ -153,26 +190,37 @@ export const principles = [
 
 export const experience = [
     {
-        years: '2025 \u2013 now',
-        org: 'Independent',
-        role: 'Building agent-native products',
-        points: ['Overtad, the RFH protocol and the Learn AI field guides, built end to end with Claude Code.'],
+        years: 'Now',
+        org: 'Trivelta',
+        role: 'Director of AI',
+        points: [],
     },
     {
-        years: '2019 \u2013 2025',
+        years: '2015 \u2013 2025',
         org: 'DataRobot',
-        role: 'Director of Engineering, MLOps',
-        points: [
-            'Directed the Model Management and Monitoring organization: governance, monitoring, drift detection and explainability for thousands of production models.',
-            'Scaled model management and monitoring to billions of predictions a day for enterprise and regulated customers.',
-            'Led distributed teams of 25 engineers, including senior ICs and managers.',
+        role: 'Ten years, three roles',
+        roles: [
+            {
+                title: 'Director of Engineering, MLOps',
+                years: '2019 \u2013 2025',
+                points: [
+                    'Directed the Model Management and Monitoring organization: governance, monitoring, drift detection and explainability for thousands of production models.',
+                    'Scaled model management and monitoring to billions of predictions a day for enterprise and regulated customers.',
+                    'Led distributed teams of 25 engineers, including senior ICs and managers, as engineering grew from 15 to 250.',
+                ],
+            },
+            {
+                title: 'Model Management and Monitoring Lead',
+                years: '2017 \u2013 2019',
+                points: [],
+            },
+            {
+                title: 'Data Ingestion & Scale Lead',
+                years: '2015 \u2013 2017',
+                points: ['Owned the ingestion and scaling infrastructure behind the core AI platform, across multi-cloud and on-prem.'],
+            },
         ],
-    },
-    {
-        years: '2015 \u2013 2017',
-        org: 'DataRobot',
-        role: 'Data Ingestion & Scale Lead',
-        points: ['Owned the ingestion and scaling infrastructure behind the core AI platform, across multi-cloud and on-prem.'],
+        points: [],
     },
     {
         years: 'Earlier',

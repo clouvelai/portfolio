@@ -10,11 +10,11 @@ export default function Experience() {
                 <Reveal className="lg:sticky lg:top-28 lg:self-start">
                     <SectionLabel index="§3">Experience</SectionLabel>
                     <h2 className="mt-6 font-serif text-[clamp(2.4rem,4.6vw,4rem)] leading-[1.02] tracking-[-0.01em]">
-                        Before agents: thousands of models in production.
+                        A decade of putting models into production.
                     </h2>
                     <p className="mt-6 max-w-sm text-[15.5px] leading-relaxed text-muted">
-                        Before agents, I spent years on the unglamorous half of AI: governance, monitoring, drift and the
-                        data systems that keep thousands of models honest at enterprise scale.
+                        Ten years at DataRobot on the unglamorous half of AI: governance, monitoring, drift and the data
+                        systems that keep thousands of models honest at enterprise scale. Now I lead AI at Trivelta.
                     </p>
                     <a
                         href={profile.resume}
@@ -34,6 +34,26 @@ export default function Experience() {
                                     <h3 className="font-serif text-[1.85rem] leading-none">{item.org}</h3>
                                     <span className="text-[14.5px] text-ink-2">{item.role}</span>
                                 </div>
+                                {item.roles && (
+                                    <ol className="mt-5 space-y-5 border-l border-line pl-5">
+                                        {item.roles.map((role) => (
+                                            <li key={role.title} className="relative">
+                                                <span className="absolute -left-[1.55rem] top-[0.5em] h-2 w-2 rounded-full border border-faint bg-paper" />
+                                                <div className="flex flex-wrap items-baseline gap-x-3">
+                                                    <span className="text-[15px] font-medium text-ink">{role.title}</span>
+                                                    <span className="font-mono text-[11.5px] text-muted">{role.years}</span>
+                                                </div>
+                                                {role.points.length > 0 && (
+                                                    <ul className="mt-2 space-y-1.5">
+                                                        {role.points.map((point) => (
+                                                            <li key={point.slice(0, 30)} className="text-[14.5px] leading-relaxed text-muted">{point}</li>
+                                                        ))}
+                                                    </ul>
+                                                )}
+                                            </li>
+                                        ))}
+                                    </ol>
+                                )}
                                 {item.points.length > 0 && (
                                     <ul className="mt-4 space-y-2">
                                         {item.points.map((point) => (

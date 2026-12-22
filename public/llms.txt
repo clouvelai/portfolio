@@ -1,6 +1,6 @@
 # Samuel Clark
 
-> AI engineer in Boston. Builds agents that work in the real world and the infrastructure that keeps them honest. Former Director of Engineering, MLOps at DataRobot. Open to senior IC and leadership roles in AI, spring 2027.
+> Director of AI at Trivelta, based in Boston. Builds agents that work in the real world and the infrastructure that keeps them honest. Ten years at DataRobot, most recently as Director of Engineering, MLOps.
 
 Contact: samuelmacarthurclark@gmail.com
 LinkedIn: https://www.linkedin.com/in/samclark77/
@@ -10,6 +10,7 @@ Resume: https://samuelclark.dev/Samuel_Clark_CV_2025.pdf
 ## Work
 
 - [Overtad](https://overtad.com/): ad space for AI agents, labeled so they can trust it. A free feed of US economic release dates with at most one clearly marked sponsored object per response. Booking by API answers HTTP 402 with x402 payment options; USDC on Base is verified on-chain. A Claude agent runs the site on a measured daily improvement loop, with disclosure, payment and policy rules outside its reach.
+- [Clouvel](https://clouvel.ai/): an AI illustrator that reads Reddit and paints what it finds. A discovery agent scores posts for mood, topic and artistic potential (over 20,000 scanned by December 2026); the best become impressionist-style illustrations, published daily to a public gallery credited to the source thread.
 - [RFH, Request for Human](https://overtad.com/rfh): an open protocol (draft 0.1) for AI agents to hire a person, pay over x402, receive proof and keep an Ed25519-signed receipt. Spec, six JSON Schemas, a Python reference implementation and MCP and A2A bindings. Sandbox live on Overtad.
 - Learn AI: seven interactive field guides to how language models work (attention, inference speed, tokenization and sampling, training, gradient descent, weights, evals). Private preview at https://samuelclark.dev/learn.
 - [EndorArena](https://github.com/clouvelai/EndorArena): train a reinforcement learning soccer agent and coach it in plain English; an LLM turns coaching into reward weight changes.
@@ -18,7 +19,9 @@ Resume: https://samuelclark.dev/Samuel_Clark_CV_2025.pdf
 
 ## Experience
 
+- Now, Trivelta, Director of AI.
 - 2019 to 2025, DataRobot, Director of Engineering, MLOps: led Model Management and Monitoring (governance, monitoring, drift detection, explainability) for thousands of production models; scaled it to billions of predictions a day; led distributed teams of 25 engineers.
+- 2017 to 2019, DataRobot, Model Management and Monitoring Lead.
 - 2015 to 2017, DataRobot, Data Ingestion & Scale Lead.
 - Earlier: Kanjoya, Buzzient.
 - Swarthmore College, BA Computer Science, 2013.

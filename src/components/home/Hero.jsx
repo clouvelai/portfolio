@@ -43,9 +43,10 @@ export default function Hero() {
                         <em className="text-signal">and the systems that keep them honest.</em>
                     </motion.h1>
 
-                    <motion.p {...rise(0.18)} className="mt-8 max-w-[34rem] text-[1.075rem] leading-relaxed text-ink-2">
-                        For six years I was Director of Engineering for MLOps at DataRobot, scaling model monitoring to
-                        billions of predictions a day. Now I build agent-native products end to end: an ad network that
+                    <motion.p {...rise(0.18)} className="mt-8 max-w-[35rem] text-[1.075rem] leading-relaxed text-ink-2">
+                        I&rsquo;m Director of AI at Trivelta. Before that I spent ten years at DataRobot, most recently as
+                        Director of Engineering for MLOps, scaling model monitoring to billions of predictions a day. On my
+                        own time I build agent-native products end to end: an illustrator that paints Reddit, an ad network
                         agents can trust, and an open protocol for agents to hire people.
                     </motion.p>
 

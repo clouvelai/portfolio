@@ -23,7 +23,7 @@ export default function Contact() {
                 <Reveal delay={0.08} className="mt-12 flex flex-col gap-10 sm:flex-row sm:items-end sm:justify-between">
                     <div>
                         <p className="max-w-md text-[16px] leading-relaxed text-ink-2">
-                            I&rsquo;m talking with teams about senior IC and leadership roles in AI for spring 2027.
+                            I like comparing notes with people building in this space. Email is the fastest way to reach me.
                         </p>
                         <a
                             href={`mailto:${profile.email}`}

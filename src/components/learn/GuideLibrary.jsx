@@ -10,7 +10,7 @@ export default function GuideLibrary() {
     useEffect(() => {
         document.title = 'Learn AI · Samuel Clark'
         return () => {
-            document.title = 'Samuel Clark · AI engineer'
+            document.title = 'Samuel Clark · Director of AI'
         }
     }, [])
 
