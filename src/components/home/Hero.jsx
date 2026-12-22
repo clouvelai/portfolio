@@ -59,10 +59,10 @@ export default function Hero() {
                             <ArrowDown size={16} className="transition-transform group-hover:translate-y-0.5" />
                         </a>
                         <a
-                            href={profile.resume}
+                            href="#contact"
                             className="group inline-flex items-center gap-2 rounded-full border border-line bg-card/60 px-6 py-3.5 text-[15px] font-medium text-ink transition-colors hover:border-ink/30"
                         >
-                            Résumé
+                            Get in touch
                             <ArrowUpRight size={16} className="text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                         </a>
                     </motion.div>

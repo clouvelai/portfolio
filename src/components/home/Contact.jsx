@@ -6,7 +6,6 @@ import { profile } from '../../content/work'
 const links = [
     { label: 'LinkedIn', href: profile.linkedin },
     { label: 'GitHub', href: profile.github },
-    { label: 'Résumé', href: profile.resume },
 ]
 
 export default function Contact() {

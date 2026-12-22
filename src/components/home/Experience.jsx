@@ -17,10 +17,12 @@ export default function Experience() {
                         systems that keep thousands of models honest at enterprise scale. Now I lead AI at Trivelta.
                     </p>
                     <a
-                        href={profile.resume}
+                        href={profile.linkedin}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="group mt-8 inline-flex items-center gap-1.5 text-[14.5px] font-medium text-ink underline decoration-line underline-offset-[6px] hover:decoration-signal"
                     >
-                        Full résumé (PDF)
+                        Full history on LinkedIn
                         <ArrowUpRight size={15} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                     </a>
                 </Reveal>
