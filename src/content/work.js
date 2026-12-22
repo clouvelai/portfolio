@@ -122,11 +122,6 @@ export const clouvel = {
         { title: 'This bird that is on my slice of bread.', sub: 'r/mildlyinteresting', potential: '8.0' },
         { title: 'Romantic moment interrupted by an uninvited guest', sub: 'r/funny', potential: '8.0' },
     ],
-    painted: {
-        title: 'The Pie That Chose Beauty Over Easy Serving',
-        sub: 'r/Baking',
-        caption: 'A Thanksgiving baker turns humble apples into an edible sunset, gorgeous enough to admire, stubborn enough to resist the knife.',
-    },
     stack: ['Python', 'LangChain', 'OpenAI', 'Reddit API', 'Postgres', 'Redis', 'Railway'],
 }
 

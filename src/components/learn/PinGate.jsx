@@ -96,11 +96,10 @@ export default function PinGate({ onUnlock }) {
     }
 
     return (
-        <div className="min-h-screen">
+        <div className="grain min-h-screen bg-paper text-ink">
             <SiteNav variant="interior" />
             <div className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pt-20">
-                <div className="absolute top-0 right-0 w-[720px] h-[720px] bg-blue-400/10 rounded-full blur-[120px] -z-10" />
-                <div className="absolute bottom-0 left-0 w-[560px] h-[560px] bg-purple-400/10 rounded-full blur-[120px] -z-10" />
+                <div className="rule-grid pointer-events-none absolute inset-0 -z-10" aria-hidden="true" />
 
                 <motion.div
                     initial={{ opacity: 0, y: 16 }}
@@ -108,9 +107,9 @@ export default function PinGate({ onUnlock }) {
                     transition={{ duration: 0.55, ease: 'easeOut' }}
                     className="relative w-full max-w-md text-center"
                 >
-                    <p className="text-xs font-semibold tracking-[0.22em] uppercase text-blue-600">Field guides</p>
-                    <h1 className="mt-4 text-5xl sm:text-6xl font-bold tracking-tight text-gray-900">Learn AI</h1>
-                    <p className="mt-4 text-lg text-gray-600 font-light">Field notes on how language models work.</p>
+                    <p className="font-mono text-[11.5px] uppercase tracking-[0.18em] text-signal">Field guides</p>
+                    <h1 className="mt-4 font-serif text-6xl leading-none tracking-tight sm:text-7xl">Learn AI</h1>
+                    <p className="mt-5 text-[17px] text-muted">Field notes on how language models work.</p>
 
                     <motion.div
                         key={shake}
@@ -135,7 +134,7 @@ export default function PinGate({ onUnlock }) {
                                 spellCheck={false}
                                 maxLength={1}
                                 aria-label={`Digit ${index + 1} of ${LENGTH}`}
-                                className="h-[4.5rem] w-14 sm:w-16 rounded-2xl border border-gray-200 bg-white/80 text-center text-2xl font-medium text-gray-900 shadow-sm outline-none transition-shadow focus:border-gray-900 focus:shadow-md"
+                                className="h-[4.5rem] w-14 sm:w-16 rounded-2xl border border-line bg-card text-center font-mono text-2xl text-ink shadow-sm outline-none transition-shadow focus:border-ink focus:shadow-md"
                             />
                         ))}
                     </motion.div>

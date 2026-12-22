@@ -2,18 +2,6 @@ import Reveal from './Reveal'
 import { OutLink, Stack, Status } from './Pieces'
 import { clouvel } from '../../content/work'
 
-// A painterly stand-in for the day's illustration: layered dabs of colour, no image needed.
-const canvas = {
-    backgroundImage: [
-        'radial-gradient(60% 45% at 25% 30%, rgba(255,196,120,.95), transparent 70%)',
-        'radial-gradient(45% 40% at 78% 22%, rgba(255,140,90,.85), transparent 70%)',
-        'radial-gradient(55% 50% at 60% 70%, rgba(214,72,110,.75), transparent 72%)',
-        'radial-gradient(40% 35% at 20% 80%, rgba(120,70,160,.7), transparent 70%)',
-        'radial-gradient(30% 25% at 85% 85%, rgba(60,90,170,.6), transparent 70%)',
-        'linear-gradient(160deg, #F7C98B, #E2763F 45%, #8E3B6E 80%, #3B3466)',
-    ].join(','),
-}
-
 export default function Clouvel() {
     return (
         <article id="clouvel" className="scroll-mt-24 border-t border-line pt-14 sm:pt-20">
@@ -60,7 +48,7 @@ export default function Clouvel() {
                     </div>
                 </Reveal>
 
-                <Reveal delay={0.1} className="min-w-0 space-y-4">
+                <Reveal delay={0.1} className="min-w-0">
                     <div className="overflow-hidden rounded-2xl border border-night-line bg-night shadow-[0_24px_60px_-30px_rgba(22,20,15,0.5)]">
                         <div className="flex items-center justify-between gap-4 border-b border-night-line px-4 py-3 font-mono text-[11px]">
                             <span className="text-night-text">discovery agent · scoring</span>
@@ -79,18 +67,6 @@ export default function Clouvel() {
                         </ul>
                     </div>
 
-                    <figure className="overflow-hidden rounded-2xl border border-line bg-card shadow-[0_24px_60px_-34px_rgba(22,20,15,0.45)]">
-                        <div className="relative h-44 sm:h-52" style={canvas} aria-hidden="true">
-                            <span className="absolute left-3 top-3 rounded-full bg-[#FF6B3D] px-3 py-1 text-[11.5px] font-medium text-white">
-                                {clouvel.painted.sub}
-                            </span>
-                        </div>
-                        <figcaption className="p-5">
-                            <div className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-faint">From the gallery</div>
-                            <div className="mt-2 font-serif text-[1.55rem] leading-[1.1]">{clouvel.painted.title}</div>
-                            <p className="mt-2 text-[13.5px] leading-snug text-muted">{clouvel.painted.caption}</p>
-                        </figcaption>
-                    </figure>
                 </Reveal>
             </div>
 
