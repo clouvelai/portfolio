@@ -9,7 +9,7 @@ export default function Guides() {
         <article id="learn" className="scroll-mt-24">
             <div className="overflow-hidden rounded-3xl bg-night text-night-text">
                 <div className="grid gap-12 p-7 sm:p-12 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
-                    <Reveal>
+                    <Reveal className="min-w-0">
                         <div className="flex items-baseline gap-5">
                             <span className="font-mono text-[12px] text-night-muted">{guidesFeature.index}</span>
                             <h3 className="font-serif text-6xl leading-none tracking-tight sm:text-7xl">{guidesFeature.name}</h3>
@@ -31,7 +31,7 @@ export default function Guides() {
                         </p>
                     </Reveal>
 
-                    <Reveal delay={0.08}>
+                    <Reveal delay={0.08} className="min-w-0">
                         <ol className="border-t border-night-line">
                             {guides.map((guide) => (
                                 <li key={guide.slug} className="grid grid-cols-[2.25rem_1fr] items-baseline gap-4 border-b border-night-line py-4">

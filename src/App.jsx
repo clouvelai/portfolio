@@ -13,7 +13,7 @@ import GuideReader from './components/learn/GuideReader'
 
 function Portfolio() {
     return (
-        <div className="grain min-h-screen">
+        <div className="grain min-h-screen overflow-x-clip">
             <SiteNav />
 
             <main>

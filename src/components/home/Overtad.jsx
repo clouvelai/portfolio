@@ -24,7 +24,7 @@ export default function Overtad() {
             </Reveal>
 
             <div className="mt-12 grid gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
-                <Reveal className="space-y-5 text-[16px] leading-relaxed text-ink-2">
+                <Reveal className="min-w-0 space-y-5 text-[16px] leading-relaxed text-ink-2">
                     {overtad.body.map((p) => (
                         <p key={p.slice(0, 24)}>{p}</p>
                     ))}
@@ -41,7 +41,7 @@ export default function Overtad() {
                     </div>
                 </Reveal>
 
-                <Reveal delay={0.1}>
+                <Reveal delay={0.1} className="min-w-0">
                     <CodeCard title="GET /api/v1/events" meta="what an agent receives" code={overtad.sample} />
                 </Reveal>
             </div>
