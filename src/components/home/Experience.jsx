@@ -7,7 +7,7 @@ export default function Experience() {
     return (
         <section id="experience" className="scroll-mt-20 border-t border-line px-6 py-24 sm:py-32">
             <div className="mx-auto grid max-w-[1200px] gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-                <Reveal>
+                <Reveal className="lg:sticky lg:top-28 lg:self-start">
                     <SectionLabel index="§3">Experience</SectionLabel>
                     <h2 className="mt-6 font-serif text-[clamp(2.4rem,4.6vw,4rem)] leading-[1.02] tracking-[-0.01em]">
                         Before agents: thousands of models in production.

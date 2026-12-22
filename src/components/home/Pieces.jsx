@@ -21,7 +21,7 @@ export function Status({ children }) {
 
 export function Highlights({ items }) {
     return (
-        <ul className="grid gap-x-8 gap-y-2.5 sm:grid-cols-2">
+        <ul className="grid gap-y-2.5">
             {items.map((item) => (
                 <li key={item} className="flex gap-3 text-[14.5px] leading-snug text-ink-2">
                     <span className="mt-[0.55em] h-1 w-1 shrink-0 rounded-full bg-signal" />

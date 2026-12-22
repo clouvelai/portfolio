@@ -12,15 +12,15 @@ export default function Principles() {
                         Autonomy is only useful if people can trust it.
                     </h2>
                 </Reveal>
-                <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
+                <Reveal className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
                     {principles.map((item, i) => (
-                        <Reveal key={item.title} delay={i * 0.05} className="bg-paper p-7 sm:p-10">
+                        <div key={item.title} className="bg-paper p-7 sm:p-10">
                             <span className="font-mono text-[11.5px] text-signal">{String(i + 1).padStart(2, '0')}</span>
                             <h3 className="mt-4 font-serif text-[2rem] leading-[1.05]">{item.title}</h3>
                             <p className="mt-4 max-w-md text-[15px] leading-relaxed text-muted">{item.body}</p>
-                        </Reveal>
+                        </div>
                     ))}
-                </div>
+                </Reveal>
             </div>
         </section>
     )

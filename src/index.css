@@ -52,10 +52,11 @@ body {
 
 .rule-grid {
     background-image:
-        linear-gradient(to right, color-mix(in oklab, var(--color-line) 55%, transparent) 1px, transparent 1px),
-        linear-gradient(to bottom, color-mix(in oklab, var(--color-line) 55%, transparent) 1px, transparent 1px);
+        linear-gradient(to right, color-mix(in oklab, var(--color-line) 38%, transparent) 1px, transparent 1px),
+        linear-gradient(to bottom, color-mix(in oklab, var(--color-line) 38%, transparent) 1px, transparent 1px);
     background-size: 56px 56px;
-    mask-image: radial-gradient(ellipse at 70% 30%, black 20%, transparent 70%);
+    mask-image: radial-gradient(ellipse 60% 70% at 75% 35%, black 10%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 60% 70% at 75% 35%, black 10%, transparent 75%);
 }
 
 .caret {

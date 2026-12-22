@@ -15,7 +15,7 @@ export default function Hero() {
     })
 
     return (
-        <section id="top" className="relative overflow-hidden px-6 pt-32 pb-20 sm:pt-40 lg:pb-28">
+        <section id="top" className="relative overflow-hidden px-6 pt-28 pb-20 sm:pt-36 lg:pb-24">
             <div className="rule-grid pointer-events-none absolute inset-0 -z-10" />
 
             <div className="mx-auto grid w-full max-w-[1200px] items-center gap-14 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
@@ -37,7 +37,7 @@ export default function Hero() {
 
                     <motion.h1
                         {...rise(0.08)}
-                        className="font-serif text-[clamp(2.9rem,6.4vw,5.6rem)] leading-[0.98] tracking-[-0.015em] text-ink"
+                        className="font-serif text-[clamp(2.75rem,5.6vw,5.1rem)] leading-[0.98] tracking-[-0.015em] text-ink"
                     >
                         I build agents that work in the real world,{' '}
                         <em className="text-signal">and the systems that keep them honest.</em>

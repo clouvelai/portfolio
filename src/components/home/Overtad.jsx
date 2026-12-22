@@ -51,7 +51,7 @@ export default function Overtad() {
                     <h4 className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-muted">The daily loop</h4>
                     <p className="max-w-xl text-[14px] leading-snug text-muted">{overtad.loopIntro}</p>
                 </div>
-                <ol className="mt-7 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-5">
+                <ol className="mt-7 grid gap-px overflow-hidden rounded-xl border border-line bg-line lg:grid-cols-5">
                     {overtad.loop.map((item, i) => (
                         <li key={item.step} className="bg-card p-5">
                             <div className="flex items-center gap-2 font-mono text-[11px] text-faint">

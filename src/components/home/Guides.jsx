@@ -6,7 +6,7 @@ import { guidesFeature } from '../../content/work'
 
 export default function Guides() {
     return (
-        <article id="learn" className="scroll-mt-24 border-t border-line pt-14 sm:pt-20">
+        <article id="learn" className="scroll-mt-24">
             <div className="overflow-hidden rounded-3xl bg-night text-night-text">
                 <div className="grid gap-12 p-7 sm:p-12 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
                     <Reveal>

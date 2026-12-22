@@ -5,11 +5,11 @@ const STEPS = ['Discover', 'Request', 'Accept', 'Work', 'Review', 'Receipt']
 
 // The reference demo in rfh/python/examples/demo.py, replayed. Mock payments, synthetic proof.
 const LINES = [
-    { kind: 'cmd', step: 0, text: 'hire observe "Is the bakery at 41 Grand St open right now?"' },
+    { kind: 'cmd', step: 0, text: 'hire observe "Is the bakery on Grand St open?"' },
     { kind: 'req', step: 0, method: 'GET', path: '/.well-known/rfh.json', code: 200 },
-    { kind: 'note', step: 0, text: 'provider Demo Errands · kinds [observe] · receipt key ed25519' },
+    { kind: 'note', step: 0, text: 'provider Demo Errands · kinds [observe]' },
     { kind: 'req', step: 1, method: 'POST', path: '/rfh/v1/requests', code: 201 },
-    { kind: 'note', step: 1, text: 'state quoted · $8.00 · about 30 min · policy ok' },
+    { kind: 'note', step: 1, text: 'quoted $8.00 · ~30 min · policy ok' },
     { kind: 'req', step: 2, method: 'POST', path: '/requests/{id}/accept', code: 402 },
     { kind: 'note', step: 2, text: 'x402 exact · USDC on Base · pay and retry' },
     { kind: 'req', step: 2, method: 'POST', path: '/requests/{id}/accept', code: 200, extra: 'X-PAYMENT' },
@@ -111,7 +111,7 @@ export default function RfhTrace() {
                     ))}
                 </ol>
 
-                <div className="h-[23.5rem] space-y-1.5 overflow-hidden px-4 py-4 font-mono text-[12px] leading-relaxed sm:px-5 sm:text-[12.5px]" aria-hidden="true">
+                <div className="h-[25.5rem] space-y-1.5 overflow-hidden px-4 py-4 font-mono text-[12px] leading-relaxed sm:px-5 sm:text-[12.5px]" aria-hidden="true">
                     {LINES.slice(0, shown).map((line, i) => (
                         <div key={i} className="animate-[fadein_.35s_ease-out]">
                             <Line line={line} />
