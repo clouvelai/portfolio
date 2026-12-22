@@ -5,7 +5,9 @@ description: Add a new project to the portfolio's Projects section. Use this ski
 
 # Add Project
 
-This skill interactively collects project details from the user and adds the project to `src/components/Projects.jsx`, matching the exact structure of existing projects.
+This skill collects project details from the user and adds the project to `src/content/work.js`, the single source for the home page's content.
+
+> Since the Dec 2026 redesign, projects live in `src/content/work.js`: flagship case studies are their own exports (`overtad`, `rfh`, `guidesFeature`), smaller projects go in `builds` (cards: `name`, `tagline`, `description`, `tags`, `href`) and one-liners go in `more` (`name`, `note`, `href`). Add new projects to `builds` or `more` unless the user asks for a flagship case study. The older steps below describe the previous `Projects.jsx` layout; follow them only for the questions to ask, and skip the gradient and workflow steps.
 
 ## Step 1: Read the current file
 

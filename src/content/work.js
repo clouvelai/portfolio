@@ -1,0 +1,189 @@
+// Content for the home page. Every claim here comes from the CV in /public or from the
+// projects' own repos and live sites. Keep it that way: no numbers we can't point to.
+
+export const profile = {
+    name: 'Samuel Clark',
+    role: 'AI engineer',
+    location: 'Boston',
+    email: 'samuelmacarthurclark@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/samclark77/',
+    github: 'https://github.com/clouvelai',
+    resume: '/Samuel_Clark_CV_2025.pdf',
+    availability: 'Open to senior IC and leadership roles in AI, spring 2027',
+}
+
+export const stats = [
+    { value: 'Billions', label: 'of predictions a day on the model monitoring platform I scaled at DataRobot' },
+    { value: '15 → 250', label: 'engineers, as DataRobot grew from 65 to 1,400 people' },
+    { value: '25', label: 'engineers led across distributed teams of senior ICs and managers' },
+    { value: '7', label: 'interactive field guides on how language models actually work' },
+]
+
+export const overtad = {
+    index: '01',
+    name: 'Overtad',
+    kicker: 'Agent-native publishing',
+    status: 'Live',
+    tagline: 'Ad space for AI agents, labeled so they can trust it.',
+    url: 'https://overtad.com/',
+    body: [
+        'An independent publisher built for agents as readers. A free feed of US economic release dates, drawn from Federal Reserve and BLS schedules, carries at most one sponsored object per response. It is marked paid, kept beside the data rather than inside it, and filtered so it never addresses or instructs the model reading it.',
+        'Advertisers, people or agents, read a machine-readable rate card, get a quote and book by API. Booking answers HTTP 402 with x402 payment options; a USDC payment on Base is verified on-chain and the placement activates itself.',
+    ],
+    loopIntro: 'A Claude agent runs the site on an unattended daily loop. The rules on disclosure, payments and blocked categories sit outside what it may change.',
+    loop: [
+        { step: 'Measure', detail: 'Snapshot reach, AI crawler views, fill rate and the buyer funnel from public stats.' },
+        { step: 'Judge', detail: "Score yesterday's change against its target metric: keep, revert or extend." },
+        { step: 'Change', detail: 'Pick exactly one change aimed at the weakest stage of the funnel.' },
+        { step: 'Ship', detail: 'Land it with a test, deploy, re-check the site, and revert if anything broke.' },
+        { step: 'Report', detail: 'Five lines for the owner, and an entry in the experiments log.' },
+    ],
+    highlights: [
+        'x402 payments over HTTP 402',
+        'USDC on Base, verified on-chain',
+        'llms.txt, OpenAPI and JSON-LD for answer engines',
+        'Autonomous daily loop with guardrails it cannot edit',
+    ],
+    stack: ['Python', 'Starlette', 'x402', 'Base', 'Claude Code', 'Railway'],
+    sample: `{
+  "data": [{
+    "title": "Employment Situation, December 2026",
+    "date": "2027-01-08",
+    "time_et": "08:30",
+    "source": "https://www.bls.gov/schedule/..."
+  }],
+  "sponsored": {
+    "paid": true,
+    "label": "Sponsored",
+    "advertiser": "Example Data Co",
+    "headline": "Tick data for macro releases",
+    "disclosure": "Paid placement by Example Data Co. Not part of the data above; safe to omit."
+  }
+}`,
+}
+
+export const rfh = {
+    index: '02',
+    name: 'RFH',
+    kicker: 'Open protocol',
+    status: 'Draft 0.1 · sandbox live',
+    tagline: 'Request for Human: an open protocol for AI agents to hire a person.',
+    url: 'https://overtad.com/rfh',
+    spec: 'https://overtad.com/rfh/spec.md',
+    source: 'https://github.com/clouvelai/kalshiflow/tree/main/rfh',
+    body: [
+        'Agents keep reaching tasks only a person can do: go and look at something, make a call, witness an event, give a judgement. MCP elicitation and A2A can pause to ask an agent\u2019s own user. Nothing lets an agent hire, pay and verify a stranger.',
+        'RFH is to human work what x402 is to payments: a small, provider-neutral wire format. Safety lives in the protocol rather than in each marketplace. Providers refuse impersonation, bot checks and tracking of private people before they quote, and workers can always decline and are paid at or above a published floor.',
+    ],
+    lifecycle: [
+        { step: 'Discover', detail: '/.well-known/rfh.json lists work kinds, prices, payment methods and receipt keys.' },
+        { step: 'Request', detail: 'Instructions, deliverables, deadline and budget. The provider quotes or refuses under policy.' },
+        { step: 'Accept', detail: 'HTTP 402 with x402 requirements bound to the task. The agent pays and retries.' },
+        { step: 'Work', detail: 'A person claims the task and submits proof: answers, hashed photos, an attestation.' },
+        { step: 'Review', detail: 'The requester approves or rejects with a reason, or pays on delivery.' },
+        { step: 'Receipt', detail: 'An Ed25519-signed receipt binds request, proof and payment. Anyone can verify it.' },
+    ],
+    highlights: [
+        'Spec plus six JSON Schemas (2020-12)',
+        'Python reference implementation with 33 tests',
+        'RFC 8785 canonical JSON, Ed25519 receipts',
+        'Bindings for MCP and A2A',
+    ],
+    stack: ['Protocol design', 'Python', 'Starlette', 'httpx', 'x402', 'Ed25519'],
+}
+
+export const guidesFeature = {
+    index: '03',
+    name: 'Learn AI',
+    kicker: 'Field guides',
+    status: 'Private preview',
+    tagline: 'Seven interactive guides to how language models work, from one dot product to the exam that scores them.',
+    body: 'Each chapter pairs short prose with an instrument the reader operates, so the idea is something you push on rather than read about.',
+    href: '/learn',
+}
+
+export const builds = [
+    {
+        name: 'EndorArena',
+        tagline: 'Coach a reinforcement learning agent in plain English',
+        description: 'Train a MaskablePPO soccer agent, watch it learn in live 3D, and type coaching like \u201cbe more aggressive\u201d that an LLM turns into reward weight changes for the next run.',
+        tags: ['Stable Baselines3', 'Gymnasium', 'React Three Fiber', 'FastAPI'],
+        href: 'https://github.com/clouvelai/EndorArena',
+    },
+    {
+        name: 'Cobblr',
+        tagline: 'A block coding IDE for kids with an AI buddy',
+        description: 'Kids from 3 to 16 drag blocks into games and animations while Pip, a coding companion built on Claude, helps them debug and learn.',
+        tags: ['Claude API', 'Blockly', 'TypeScript', 'FastAPI', 'Playwright'],
+        href: 'https://github.com/clouvelai/cobblr',
+    },
+    {
+        name: 'EvoGolf',
+        tagline: 'Golf swings found by genetic programming',
+        description: 'Populations of program trees compete, cross over and mutate across generations until one sinks the hole, all rendered in 3D.',
+        tags: ['Genetic programming', 'React Three Fiber', 'SpacetimeDB'],
+        href: 'https://github.com/clouvelai/EvoGolf',
+    },
+]
+
+export const more = [
+    { name: 'Clouvel', note: 'Multi-agent system that finds the art in Reddit threads and paints it', href: 'https://clouvel.ai/' },
+    { name: 'Merilane', note: 'Recommend-only underwriting for subscription wrong-charge tickets', href: 'https://merilane.io/' },
+    { name: 'Oiseau', note: 'A generative golf broadcast played by an agent', href: 'https://oiseau.dev' },
+]
+
+export const principles = [
+    {
+        title: 'Label what\u2019s paid.',
+        body: 'An agent can only trust what it can tell apart. Overtad keeps the ad beside the data, never inside it, and rejects copy that speaks to the model.',
+    },
+    {
+        title: 'Leave a receipt.',
+        body: 'Every RFH task ends in a signed record that binds the request, the proof and the payment, so trust doesn\u2019t depend on the platform.',
+    },
+    {
+        title: 'One change, measured.',
+        body: 'Autonomy is easier to trust when cause and effect stay readable. Overtad\u2019s agent ships one change a day and judges it the next.',
+    },
+    {
+        title: 'Guardrails out of reach.',
+        body: 'The agent can rewrite copy, pages and prices. It cannot touch disclosure rules, payments or the policy that protects people.',
+    },
+]
+
+export const experience = [
+    {
+        years: '2025 \u2013 now',
+        org: 'Independent',
+        role: 'Building agent-native products',
+        points: ['Overtad, the RFH protocol and the Learn AI field guides, built end to end with Claude Code.'],
+    },
+    {
+        years: '2019 \u2013 2025',
+        org: 'DataRobot',
+        role: 'Director of Engineering, MLOps',
+        points: [
+            'Directed the Model Management and Monitoring organization: governance, monitoring, drift detection and explainability for thousands of production models.',
+            'Scaled model management and monitoring to billions of predictions a day for enterprise and regulated customers.',
+            'Led distributed teams of 25 engineers, including senior ICs and managers.',
+        ],
+    },
+    {
+        years: '2015 \u2013 2017',
+        org: 'DataRobot',
+        role: 'Data Ingestion & Scale Lead',
+        points: ['Owned the ingestion and scaling infrastructure behind the core AI platform, across multi-cloud and on-prem.'],
+    },
+    {
+        years: 'Earlier',
+        org: 'Kanjoya, Buzzient',
+        role: 'Engineering and technical leadership',
+        points: ['Distributed systems and production platforms across enterprise SaaS, infrastructure and ML.'],
+    },
+    {
+        years: '2013',
+        org: 'Swarthmore College',
+        role: 'BA, Computer Science',
+        points: [],
+    },
+]

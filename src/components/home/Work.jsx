@@ -1,0 +1,27 @@
+import Reveal from './Reveal'
+import { SectionLabel } from './Pieces'
+import Overtad from './Overtad'
+import Rfh from './Rfh'
+import Guides from './Guides'
+import Builds from './Builds'
+
+export default function Work() {
+    return (
+        <section id="work" className="scroll-mt-20 px-6 py-24 sm:py-32">
+            <div className="mx-auto max-w-[1200px]">
+                <Reveal>
+                    <SectionLabel index="§1">Selected work</SectionLabel>
+                    <h2 className="mt-6 max-w-4xl font-serif text-[clamp(2.4rem,4.6vw,4rem)] leading-[1.02] tracking-[-0.01em]">
+                        Products where the agent is the user, the operator, or the one hiring.
+                    </h2>
+                </Reveal>
+                <div className="mt-16 space-y-20 sm:space-y-28">
+                    <Overtad />
+                    <Rfh />
+                    <Guides />
+                    <Builds />
+                </div>
+            </div>
+        </section>
+    )
+}

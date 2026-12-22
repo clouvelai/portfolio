@@ -6,3 +6,5 @@ Allow: /
 Disallow: /admin-login
 Disallow: /wp-admin
 Disallow: /api/internal/
+
+Sitemap: https://samuelclark.dev/sitemap.xml

@@ -37,7 +37,7 @@ export default function GuideReader() {
         if (!guide) return undefined
         document.title = `${guide.title} · Learn AI`
         return () => {
-            document.title = 'Samuel Clark - Portfolio'
+            document.title = 'Samuel Clark · AI engineer'
         }
     }, [guide])
 
