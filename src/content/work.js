@@ -170,13 +170,6 @@ export const builds = [
         tags: ['Genetic programming', 'React Three Fiber', 'SpacetimeDB'],
         href: 'https://github.com/clouvelai/EvoGolf',
     },
-    {
-        name: 'Oiseau',
-        tagline: 'A generative golf broadcast played by an agent',
-        description: 'The course comes from a seed. Mireille, the agent golfer, asks /jev for each shot, a die bends the result, and one stored flight is what every viewer watches.',
-        tags: ['/jev', 'TypeSafe', 'SpacetimeDB'],
-        href: 'https://oiseau.dev',
-    },
 ]
 
 export const principles = [

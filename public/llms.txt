@@ -17,7 +17,6 @@ Resume: https://samuelclark.dev/Samuel_Clark_CV.pdf
 - [EndorArena](https://github.com/clouvelai/EndorArena): train a reinforcement learning soccer agent and coach it in plain English; an LLM turns coaching into reward weight changes.
 - [Cobblr](https://github.com/clouvelai/cobblr): block coding IDE for kids with Pip, an AI coding companion built on Claude.
 - [EvoGolf](https://github.com/clouvelai/EvoGolf): golf swings evolved by genetic programming, in 3D.
-- [Oiseau](https://oiseau.dev): a generative golf broadcast played by an agent.
 
 ## Experience
 

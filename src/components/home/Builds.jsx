@@ -11,7 +11,7 @@ export default function Builds() {
                 <p className="max-w-md text-[14.5px] text-muted">Smaller products and experiments: decision APIs, reinforcement learning, evolution and AI for kids.</p>
             </Reveal>
 
-            <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-10 grid gap-5 md:grid-cols-2">
                 {builds.map((build, i) => (
                     <Reveal key={build.name} delay={i * 0.06}>
                         <a
