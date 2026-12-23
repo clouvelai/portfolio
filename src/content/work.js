@@ -143,6 +143,13 @@ export const guidesFeature = {
 
 export const builds = [
     {
+        name: 'Merilane',
+        tagline: 'Underwriting for subscription wrong-charge tickets',
+        description: 'Paste the ticket and invoice and Merilane returns Credit, Escalate or Deny, with a confidence, a rationale and an audit row. It only recommends: your own stack still moves the money.',
+        tags: ['/jev', 'TypeSafe', 'Decision API', 'Stripe', 'Zendesk'],
+        href: 'https://merilane.io/',
+    },
+    {
         name: 'EndorArena',
         tagline: 'Coach a reinforcement learning agent in plain English',
         description: 'Train a MaskablePPO soccer agent, watch it learn in live 3D, and type coaching like \u201cbe more aggressive\u201d that an LLM turns into reward weight changes for the next run.',
@@ -163,11 +170,13 @@ export const builds = [
         tags: ['Genetic programming', 'React Three Fiber', 'SpacetimeDB'],
         href: 'https://github.com/clouvelai/EvoGolf',
     },
-]
-
-export const more = [
-    { name: 'Merilane', note: 'Recommend-only underwriting for subscription wrong-charge tickets', href: 'https://merilane.io/' },
-    { name: 'Oiseau', note: 'A generative golf broadcast played by an agent', href: 'https://oiseau.dev' },
+    {
+        name: 'Oiseau',
+        tagline: 'A generative golf broadcast played by an agent',
+        description: 'The course comes from a seed. Mireille, the agent golfer, asks /jev for each shot, a die bends the result, and one stored flight is what every viewer watches.',
+        tags: ['/jev', 'TypeSafe', 'SpacetimeDB'],
+        href: 'https://oiseau.dev',
+    },
 ]
 
 export const principles = [

@@ -1,17 +1,17 @@
 import { ArrowUpRight } from 'lucide-react'
 import Reveal from './Reveal'
 import { Stack } from './Pieces'
-import { builds, more } from '../../content/work'
+import { builds } from '../../content/work'
 
 export default function Builds() {
     return (
         <div className="border-t border-line pt-14 sm:pt-20">
             <Reveal className="flex flex-wrap items-baseline justify-between gap-4">
                 <h3 className="font-serif text-4xl leading-none tracking-tight sm:text-5xl">More builds</h3>
-                <p className="max-w-md text-[14.5px] text-muted">Smaller experiments in reinforcement learning, evolution and AI for kids.</p>
+                <p className="max-w-md text-[14.5px] text-muted">Smaller products and experiments: decision APIs, reinforcement learning, evolution and AI for kids.</p>
             </Reveal>
 
-            <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
                 {builds.map((build, i) => (
                     <Reveal key={build.name} delay={i * 0.06}>
                         <a
@@ -33,25 +33,6 @@ export default function Builds() {
                     </Reveal>
                 ))}
             </div>
-
-            <Reveal className="mt-10">
-                <ul className="border-t border-line">
-                    {more.map((item) => (
-                        <li key={item.name}>
-                            <a
-                                href={item.href}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="group grid grid-cols-[7.5rem_1fr_auto] items-baseline gap-4 border-b border-line py-4 sm:grid-cols-[10rem_1fr_auto]"
-                            >
-                                <span className="font-serif text-[1.5rem] leading-none">{item.name}</span>
-                                <span className="text-[14px] leading-snug text-muted transition-colors group-hover:text-ink-2">{item.note}</span>
-                                <ArrowUpRight size={15} className="text-faint transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink" />
-                            </a>
-                        </li>
-                    ))}
-                </ul>
-            </Reveal>
         </div>
     )
 }

@@ -28,7 +28,7 @@ function Portfolio() {
             {/* Multiple hidden honeypot links: different techniques to catch various bot types */}
             <footer className="relative border-t border-line px-6 py-10">
                 <div className="mx-auto flex max-w-[1200px] flex-col gap-3 font-mono text-[11.5px] text-muted sm:flex-row sm:items-center sm:justify-between">
-                    <p>&copy; {new Date().getFullYear()} Samuel Clark. Designed and built with Claude Code.</p>
+                    <p>&copy; {new Date().getFullYear()} Samuel Clark.</p>
                     <p className="flex gap-5">
                         <a href="/llms.txt" className="hover:text-ink">llms.txt</a>
                         <a href="#top" className="hover:text-ink">Back to top ↑</a>

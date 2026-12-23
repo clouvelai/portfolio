@@ -13,9 +13,11 @@ Resume: https://samuelclark.dev/Samuel_Clark_CV.pdf
 - [Clouvel](https://clouvel.ai/): an AI illustrator that reads Reddit and paints what it finds. A discovery agent scores posts for mood, topic and artistic potential (over 20,000 scanned by December 2026); the best become impressionist-style illustrations, published daily to a public gallery credited to the source thread.
 - [RFH, Request for Human](https://overtad.com/rfh): an open protocol (draft 0.1) for AI agents to hire a person, pay over x402, receive proof and keep an Ed25519-signed receipt. Spec, six JSON Schemas, a Python reference implementation and MCP and A2A bindings. Sandbox live on Overtad.
 - Learn AI: seven interactive field guides to how language models work (attention, inference speed, tokenization and sampling, training, gradient descent, weights, evals). Private preview at https://samuelclark.dev/learn.
+- [Merilane](https://merilane.io/): recommend-only underwriting for subscription wrong-charge tickets (Credit, Escalate or Deny, with a rationale).
 - [EndorArena](https://github.com/clouvelai/EndorArena): train a reinforcement learning soccer agent and coach it in plain English; an LLM turns coaching into reward weight changes.
 - [Cobblr](https://github.com/clouvelai/cobblr): block coding IDE for kids with Pip, an AI coding companion built on Claude.
 - [EvoGolf](https://github.com/clouvelai/EvoGolf): golf swings evolved by genetic programming, in 3D.
+- [Oiseau](https://oiseau.dev): a generative golf broadcast played by an agent.
 
 ## Experience
 
