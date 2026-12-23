@@ -1,3 +1,4 @@
+// Guides marked open read without the code; the rest stay a private preview.
 export const guides = [
     {
         slug: 'attention',
@@ -5,6 +6,7 @@ export const guides = [
         title: 'Attention',
         topic: 'From one dot product to the frontier',
         file: '01-attention.html',
+        open: true,
     },
     {
         slug: 'tokens-per-second',
@@ -96,4 +98,16 @@ export function prepareGuide(html) {
         }
     )
     return linked + seriesBridge
+}
+
+export const isOpenGuide = (slug) => guides.some((guide) => guide.slug === slug && guide.open)
+
+export const STORAGE_KEY = 'learn-ai-unlocked'
+
+export function readUnlocked() {
+    try {
+        return sessionStorage.getItem(STORAGE_KEY) === '1'
+    } catch {
+        return false
+    }
 }

@@ -70,7 +70,35 @@ export default function Clouvel() {
                 </Reveal>
             </div>
 
-            <Reveal className="mt-14 rounded-2xl border border-line bg-card/70 p-6 sm:p-8">
+            <Reveal className="mt-14">
+                <div className="flex flex-wrap items-baseline justify-between gap-3">
+                    <h4 className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-muted">From the gallery</h4>
+                    <span className="font-mono text-[11px] text-faint">Painted by Clouvel from the thread named under each piece</span>
+                </div>
+                <div className="mt-5 grid gap-4 sm:grid-cols-3">
+                    {clouvel.gallery.map((piece) => (
+                        <figure key={piece.src} className="group overflow-hidden rounded-2xl border border-line bg-card">
+                            <div className="aspect-square overflow-hidden bg-paper-2">
+                                <img
+                                    src={piece.src}
+                                    alt={`${piece.title}, an impressionist-style painting by Clouvel`}
+                                    width="720"
+                                    height="720"
+                                    loading="lazy"
+                                    decoding="async"
+                                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                                />
+                            </div>
+                            <figcaption className="px-4 py-3.5">
+                                <div className="font-serif text-[1.2rem] leading-tight">{piece.title}</div>
+                                <div className="mt-1 font-mono text-[11px] text-muted">{piece.sub}</div>
+                            </figcaption>
+                        </figure>
+                    ))}
+                </div>
+            </Reveal>
+
+            <Reveal className="mt-10 rounded-2xl border border-line bg-card/70 p-6 sm:p-8">
                 <h4 className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-muted">The pipeline</h4>
                 <ol className="mt-7 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
                     {clouvel.pipeline.map((item, i) => (

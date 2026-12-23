@@ -68,13 +68,14 @@ function Line({ line }) {
 
 export default function RfhTrace() {
     const reduce = useReducedMotion()
-    const [shown, setShown] = useState(reduce ? LINES.length : 0)
+    // Open partway through, so the first glance already shows the protocol at work.
+    const [shown, setShown] = useState(reduce ? LINES.length : 5)
 
     useEffect(() => {
         if (reduce) return undefined
         const done = shown >= LINES.length
-        const wait = done ? 5200 : shown === 0 ? 700 : 620
-        const timer = setTimeout(() => setShown(done ? 0 : shown + 1), wait)
+        const wait = done ? 5200 : shown === 1 ? 900 : 620
+        const timer = setTimeout(() => setShown(done ? 1 : shown + 1), wait)
         return () => clearTimeout(timer)
     }, [shown, reduce])
 

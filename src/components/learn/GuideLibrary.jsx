@@ -1,12 +1,13 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 // eslint-disable-next-line no-unused-vars
 import { motion } from 'framer-motion'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, Lock } from 'lucide-react'
 import SiteNav from '../SiteNav'
-import { guides } from '../../content/guides'
+import { guides, readUnlocked } from '../../content/guides'
 
 export default function GuideLibrary() {
+    const [unlocked] = useState(readUnlocked)
     useEffect(() => {
         document.title = 'Learn AI · Samuel Clark'
         return () => {
@@ -30,6 +31,12 @@ export default function GuideLibrary() {
                         <p className="mt-5 max-w-xl text-lg text-ink-2 leading-relaxed">
                             Seven interactive notes on how language models work, from a single dot product to the exam that scores them.
                         </p>
+                        {!unlocked && (
+                            <p className="mt-5 flex items-center gap-2 font-mono text-[12px] text-muted">
+                                <Lock size={12} />
+                                Chapter 01 is open to everyone. The rest are a private preview: ask me for the code.
+                            </p>
+                        )}
                     </motion.header>
 
                     <ol className="mt-14 border-t border-line">
@@ -55,10 +62,14 @@ export default function GuideLibrary() {
                                             {guide.topic}
                                         </span>
                                     </span>
-                                    <ArrowUpRight
-                                        size={18}
-                                        className="text-faint transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink"
-                                    />
+                                    {unlocked || guide.open ? (
+                                        <ArrowUpRight
+                                            size={18}
+                                            className="text-faint transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink"
+                                        />
+                                    ) : (
+                                        <Lock size={15} className="text-faint" aria-label="Needs the code" />
+                                    )}
                                 </Link>
                             </motion.li>
                         ))}

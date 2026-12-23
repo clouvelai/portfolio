@@ -61,13 +61,16 @@ story = [
 story += section("Summary")
 story.append(Paragraph(
     "AI engineering leader who builds production AI systems and the infrastructure that keeps them trustworthy. "
-    "Director of AI at Trivelta. Before that, ten years at DataRobot, most recently as Director of Engineering for "
+    "Director of AI at Trivelta, leading the move to an AI-first engineering organization. Before that, ten years at DataRobot, most recently as Director of Engineering for "
     "MLOps, scaling model management and monitoring to billions of predictions a day while engineering grew from "
     "15 to 250 and the company from 65 to 1,400 people. Outside work I build agent-native products end to end: "
     "Clouvel, Overtad and the RFH protocol.", body))
 
 story += section("Experience")
-story += [KeepTogether([row("Trivelta", "Current"), Paragraph("Director of AI", role)]), Spacer(1, 8)]
+story += [KeepTogether([row("Trivelta", "Current"), Paragraph("Director of AI", role)] + bullets([
+    "Leading the move to an AI-first engineering organization, and staying hands-on: 9,500+ GitHub contributions since March 2026.",
+    "Time split between internal AI systems, including an AI review system that has handled 50,000 reviews in 2026, and high-priority feature work.",
+])), Spacer(1, 8)]
 
 story.append(row("DataRobot", "Boston, MA &nbsp;·&nbsp; 2015 – 2025"))
 story.append(KeepTogether([row("Director of Engineering, MLOps", "2019 – 2025", role)] + bullets([

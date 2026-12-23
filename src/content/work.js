@@ -15,7 +15,7 @@ export const profile = {
 export const stats = [
     { value: 'Billions', label: 'of predictions a day on the model monitoring platform I scaled at DataRobot' },
     { value: '15 → 250', label: 'engineers, as DataRobot grew from 65 to 1,400 people' },
-    { value: '10 yrs', label: 'at DataRobot, from data ingestion lead to Director of Engineering' },
+    { value: '9.5k', label: 'GitHub contributions since March 2026, hands-on as Director of AI at Trivelta' },
     { value: '20k+', label: 'Reddit posts read and scored by Clouvel\u2019s discovery agent' },
 ]
 
@@ -27,8 +27,8 @@ export const overtad = {
     tagline: 'Ad space for AI agents, labeled so they can trust it.',
     url: 'https://overtad.com/',
     body: [
-        'An independent publisher built for agents as readers. A free feed of US economic release dates, drawn from Federal Reserve and BLS schedules, carries at most one sponsored object per response. It is marked paid, kept beside the data rather than inside it, and filtered so it never addresses or instructs the model reading it.',
-        'Advertisers, people or agents, read a machine-readable rate card, get a quote and book by API. Booking answers HTTP 402 with x402 payment options; a USDC payment on Base is verified on-chain and the placement activates itself.',
+        'A publisher built for agents as readers. Its free feed of US economic release dates carries at most one sponsored object per response: marked paid, kept beside the data, and filtered so it never instructs the model reading it.',
+        'Advertisers, human or agent, read a machine-readable rate card and book by API. Booking answers HTTP 402; a USDC payment on Base is verified on-chain and the placement goes live by itself.',
     ],
     loopIntro: 'A Claude agent runs the site on an unattended daily loop. The rules on disclosure, payments and blocked categories sit outside what it may change.',
     loop: [
@@ -72,8 +72,8 @@ export const rfh = {
     spec: 'https://overtad.com/rfh/spec.md',
     source: 'https://github.com/clouvelai/kalshiflow/tree/main/rfh',
     body: [
-        'Agents keep reaching tasks only a person can do: go and look at something, make a call, witness an event, give a judgement. MCP elicitation and A2A can pause to ask an agent\u2019s own user. Nothing lets an agent hire, pay and verify a stranger.',
-        'RFH is to human work what x402 is to payments: a small, provider-neutral wire format. Safety lives in the protocol rather than in each marketplace. Providers refuse impersonation, bot checks and tracking of private people before they quote, and workers can always decline and are paid at or above a published floor.',
+        'Agents keep hitting tasks only a person can do: look at something, make a call, witness an event. MCP elicitation and A2A can ask an agent\u2019s own user, but nothing lets an agent hire, pay and verify a stranger.',
+        'RFH is to human work what x402 is to payments: a small, provider-neutral wire format with safety built in. Providers refuse impersonation, bot checks and tracking of private people, and workers can always decline and are paid at least a published floor.',
     ],
     lifecycle: [
         { step: 'Discover', detail: '/.well-known/rfh.json lists work kinds, prices, payment methods and receipt keys.' },
@@ -123,16 +123,22 @@ export const clouvel = {
         { title: 'Romantic moment interrupted by an uninvited guest', sub: 'r/funny', potential: '8.0' },
     ],
     stack: ['Python', 'LangChain', 'OpenAI', 'Reddit API', 'Postgres', 'Redis', 'Railway'],
+    gallery: [
+        { src: '/clouvel/jailbreak-the-main-quest.webp', title: 'Jailbreak the Main Quest', sub: 'r/GTA6unmoderated' },
+        { src: '/clouvel/pie-beauty-over-serving.webp', title: 'The Pie That Chose Beauty Over Easy Serving', sub: 'r/Baking' },
+        { src: '/clouvel/biggest-heist-was-the-launch.webp', title: 'The Biggest Heist Was the Launch', sub: 'r/gaming' },
+    ],
 }
 
 export const guidesFeature = {
     index: '04',
     name: 'Learn AI',
     kicker: 'Field guides',
-    status: 'Private preview',
+    status: 'Chapter 01 is open. The other six are a private preview: ask me for the code.',
     tagline: 'Seven interactive guides to how language models work, from one dot product to the exam that scores them.',
     body: 'Each chapter pairs short prose with an instrument the reader operates, so the idea is something you push on rather than read about.',
     href: '/learn',
+    openHref: '/learn/attention',
 }
 
 export const builds = [
@@ -188,7 +194,10 @@ export const experience = [
         years: 'Now',
         org: 'Trivelta',
         role: 'Director of AI',
-        points: [],
+        points: [
+            'Leading the move to an AI-first engineering organization, and staying hands-on: 9,500+ GitHub contributions since March 2026.',
+            'Time split between internal AI systems, including an AI review system that has handled 50,000 reviews in 2026, and high-priority feature work.',
+        ],
     },
     {
         years: '2015 \u2013 2025',

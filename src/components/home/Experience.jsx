@@ -14,7 +14,7 @@ export default function Experience() {
                     </h2>
                     <p className="mt-6 max-w-sm text-[15.5px] leading-relaxed text-muted">
                         Ten years at DataRobot on the unglamorous half of AI: governance, monitoring, drift and the data
-                        systems that keep thousands of models honest at enterprise scale. Now I lead AI at Trivelta.
+                        systems that keep thousands of models honest at enterprise scale. Now I lead Trivelta&rsquo;s move to an AI-first engineering org.
                     </p>
                     <a
                         href={profile.resume}

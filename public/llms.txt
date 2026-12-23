@@ -19,7 +19,7 @@ Resume: https://samuelclark.dev/Samuel_Clark_CV.pdf
 
 ## Experience
 
-- Now, Trivelta, Director of AI.
+- Now, Trivelta, Director of AI: leading the move to an AI-first engineering organization; hands-on, with 9,500+ GitHub contributions since March 2026; internal AI systems (including an AI review system that has handled 50,000 reviews in 2026) and high-priority feature work.
 - 2019 to 2025, DataRobot, Director of Engineering, MLOps: led Model Management and Monitoring (governance, monitoring, drift detection, explainability) for thousands of production models; scaled it to billions of predictions a day; led distributed teams of 25 engineers.
 - 2017 to 2019, DataRobot, Model Management and Monitoring Lead.
 - 2015 to 2017, DataRobot, Data Ingestion & Scale Lead.

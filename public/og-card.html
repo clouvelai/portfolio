@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="robots" content="noindex" />
+<title>Share card source</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<style>
+  html, body { margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; background: #F4F1EA; color: #16140F; font-family: Geist, system-ui, sans-serif; }
+  .card { position: relative; box-sizing: border-box; width: 1200px; height: 630px; padding: 64px 76px; display: flex; flex-direction: column; justify-content: space-between; }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(to right, rgba(220,213,198,.45) 1px, transparent 1px), linear-gradient(to bottom, rgba(220,213,198,.45) 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(ellipse 70% 80% at 80% 20%, #000 20%, transparent 75%); mask-image: radial-gradient(ellipse 70% 80% at 80% 20%, #000 20%, transparent 75%); }
+  .top { position: relative; display: flex; align-items: center; gap: 18px; }
+  .top img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+  .who { font-family: 'Geist Mono', monospace; font-size: 20px; line-height: 1.35; color: #39352C; }
+  .who b { font-weight: 400; color: #16140F; }
+  h1 { position: relative; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 92px; line-height: 0.98; letter-spacing: -0.015em; max-width: 1000px; }
+  h1 em { color: #D9481A; }
+  .foot { position: relative; display: flex; justify-content: space-between; align-items: baseline; font-family: 'Geist Mono', monospace; font-size: 20px; color: #6F695D; }
+  .foot span:first-child { color: #16140F; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="grid"></div>
+    <div class="top">
+      <img src="/headshot.webp" alt="" />
+      <div class="who"><b>Samuel Clark</b><br />Director of AI, Trivelta</div>
+    </div>
+    <h1>I build agents that work in the real world, <em>and the systems that keep them honest.</em></h1>
+    <div class="foot"><span>samuelclark.dev</span><span>Clouvel · Overtad · RFH · Learn AI</span></div>
+  </div>
+</body>
+</html>

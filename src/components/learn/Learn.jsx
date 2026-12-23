@@ -1,19 +1,16 @@
 import { useState } from 'react'
-import { Outlet } from 'react-router-dom'
+import { Outlet, useLocation } from 'react-router-dom'
 import PinGate from './PinGate'
-
-const STORAGE_KEY = 'learn-ai-unlocked'
+import { STORAGE_KEY, isOpenGuide, readUnlocked } from '../../content/guides'
 
 export default function Learn() {
-    const [unlocked, setUnlocked] = useState(() => {
-        try {
-            return sessionStorage.getItem(STORAGE_KEY) === '1'
-        } catch {
-            return false
-        }
-    })
+    const { pathname } = useLocation()
+    const [unlocked, setUnlocked] = useState(readUnlocked)
+    // The library and the open chapters read without the code.
+    const slug = pathname.replace(/^\/learn\/?/, '').replace(/\/$/, '')
+    const open = slug === '' || isOpenGuide(slug)
 
-    if (!unlocked) {
+    if (!unlocked && !open) {
         return (
             <PinGate
                 onUnlock={() => {
