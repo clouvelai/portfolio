@@ -8,7 +8,7 @@ export const profile = {
     email: 'samuelmacarthurclark@gmail.com',
     linkedin: 'https://www.linkedin.com/in/samclark77/',
     github: 'https://github.com/clouvelai',
-    resume: '/Samuel_Clark_CV.pdf',
+    resume: '/Samuel_Clark_CV.pdf?v=2026-12-23',
     availability: 'Always up for a conversation about agents, evals and AI infrastructure',
 }
 
