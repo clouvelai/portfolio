@@ -150,6 +150,13 @@ export const builds = [
         href: 'https://merilane.io/',
     },
     {
+        name: 'Bike Around Boston',
+        tagline: 'A 3D bike ride through Beacon Hill and the West End',
+        description: 'Pedal a first-person bike over real streets and the real hill, built from open map data, with 18 places to find along the way. It runs in the browser, by keyboard or touch.',
+        tags: ['three.js', 'WebGL', 'Python', 'Overture Maps', 'OpenStreetMap'],
+        href: 'https://bikearoundboston.com/',
+    },
+    {
         name: 'EndorArena',
         tagline: 'Coach a reinforcement learning agent in plain English',
         description: 'Train a MaskablePPO soccer agent, watch it learn in live 3D, and type coaching like \u201cbe more aggressive\u201d that an LLM turns into reward weight changes for the next run.',
