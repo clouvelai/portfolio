@@ -19,7 +19,7 @@ export default function Hero() {
             <div className="rule-grid pointer-events-none absolute inset-0 -z-10" />
 
             <div className="mx-auto grid w-full max-w-[1200px] items-center gap-14 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
-                <div>
+                <div className="min-w-0">
                     <motion.div {...rise(0)} className="mb-8 flex items-center gap-3">
                         <img
                             src="/headshot.webp"
@@ -46,8 +46,9 @@ export default function Hero() {
                     <motion.p {...rise(0.18)} className="mt-8 max-w-[35rem] text-[1.075rem] leading-relaxed text-ink-2">
                         I&rsquo;m Director of AI at Trivelta, leading the move to an AI-first engineering org. Before that I spent ten years at DataRobot, most recently as
                         Director of Engineering for MLOps, scaling model monitoring to billions of predictions a day. On my
-                        own time I build agent-native products end to end: an illustrator that paints Reddit, an ad network
-                        agents can trust, and an open protocol for agents to hire people.
+                        own time I build agent-native products: a record of what coding agents did and which credentials
+                        they used, an ad network agents can trust, an open protocol for agents to hire people, and an
+                        illustrator that paints Reddit.
                     </motion.p>
 
                     <motion.div {...rise(0.26)} className="mt-10 flex flex-wrap items-center gap-3">
@@ -73,7 +74,7 @@ export default function Hero() {
                     </motion.p>
                 </div>
 
-                <motion.div {...rise(0.3)} className="w-full lg:pl-4">
+                <motion.div {...rise(0.3)} className="w-full min-w-0 lg:pl-4">
                     <RfhTrace />
                 </motion.div>
             </div>

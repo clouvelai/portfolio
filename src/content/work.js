@@ -19,8 +19,69 @@ export const stats = [
     { value: '20k+', label: 'Reddit posts read and scored by Clouvel\u2019s discovery agent' },
 ]
 
-export const overtad = {
+// Keybriar is moving fast, so its entry is built to be edited here and nowhere else.
+// Something shipped: change `when` from 'Next' to 'Today'. New screenshots: replace the files
+// in public/keybriar under the same names; the frame crops from the top left at any size.
+// The first link is the main one; the rest sit beside it in the quieter style.
+export const keybriar = {
     index: '01',
+    name: 'Keybriar',
+    kicker: 'Record of agent work',
+    status: 'Early access',
+    tagline: 'A record of what your coding agents did, and which credentials they used.',
+    links: [
+        { label: 'Visit keybriar.ai', href: 'https://keybriar.ai' },
+        { label: 'Security', href: 'https://keybriar.ai/security.html' },
+    ],
+    art: {
+        src: '/keybriar/key-in-briar.svg',
+        alt: 'A brass key held upright in a flowering briar, above a green hedge.',
+    },
+    chain: {
+        title: 'one session, sealed',
+        meta: 'simplified example',
+        prompt: 'Each hash is made from the one before it. Hide an entry and watch the seal.',
+        entries: [
+            { verb: 'Read', target: 'client/retry.rs' },
+            { verb: 'Used', target: '~/.aws/credentials' },
+            { verb: 'Edited', target: 'client/retry.rs' },
+            { verb: 'Ran', target: 'cargo test' },
+            { verb: 'Committed', target: '33586ef' },
+        ],
+        restore: 'Put back',
+        intact: { label: 'Seal matches', detail: 'Every entry is here, so the last hash is the one that was sealed.' },
+        broken: { label: 'Seal broken', detail: 'An entry is missing, so the last hash is not the one that was sealed.' },
+        note: 'SHA-256, computed in your browser.',
+    },
+    body: [
+        'Keybriar keeps one record across Claude Code, Codex, Cursor and Grok. Ask who made a commit and you get the session behind it, with its agent, its task and the files it changed. Ask what a session reached and you get each credential by provider, name and route, never by value.',
+        'Entries are chained and sealed, so a changed or missing one shows. Keybriar records and warns, and never blocks, so developers change nothing about how they work.',
+    ],
+    highlights: [
+        'One Rust binary, a local SQLite record and no daemon',
+        'Hooks take a median of 3 ms, measured on an Apple laptop with 50 live sessions',
+        'Agents can query the record over MCP, read-only',
+        'An optional team server on Axum and Postgres',
+    ],
+    stack: ['Rust', 'SQLite', 'Axum', 'Postgres', 'MCP', 'Railway'],
+    shot: {
+        src: '/keybriar/sessions.jpg',
+        narrowSrc: '/keybriar/sessions-phone.jpg',
+        alt: 'The Keybriar board: live agent sessions grouped by repository, each with its task, state, context used and cost.',
+        caption: 'Every live session on one board, whichever agent is running it. Shown with sample data.',
+    },
+    roadmap: [
+        { when: 'Today', title: 'One board', detail: 'Every live session, grouped by repository, with its task, context used and cost.' },
+        { when: 'Today', title: 'Who did what', detail: 'Files, commands and commits, tied to the session that made them.' },
+        { when: 'Today', title: 'Collision warnings', detail: 'Two sessions editing the same file are both warned, and can message each other to settle it.' },
+        { when: 'Today', title: 'Credentials by name', detail: 'Which ones each session used, and where a secret was within its reach.' },
+        { when: 'Today', title: 'Team sharing', detail: 'Off until a person types a yes for each repository. Prompts and file contents are never sent.' },
+        { when: 'Next', title: 'Access, not keys', detail: 'Agents get the access they need without holding the keys.' },
+    ],
+}
+
+export const overtad = {
+    index: '02',
     name: 'Overtad',
     kicker: 'Agent-native publishing',
     status: 'Live',
@@ -63,7 +124,7 @@ export const overtad = {
 }
 
 export const rfh = {
-    index: '02',
+    index: '03',
     name: 'RFH',
     kicker: 'Open protocol',
     status: 'Draft 0.1 · sandbox live',
@@ -93,7 +154,7 @@ export const rfh = {
 }
 
 export const clouvel = {
-    index: '03',
+    index: '04',
     name: 'Clouvel',
     kicker: 'Multi-agent illustrator',
     status: 'Live · paints daily',
@@ -131,7 +192,7 @@ export const clouvel = {
 }
 
 export const humanWeights = {
-    index: '04',
+    index: '05',
     name: 'Human Weights',
     kicker: 'Game and AI benchmark',
     status: 'Live · free sign-in',
@@ -166,7 +227,7 @@ export const humanWeights = {
 }
 
 export const guidesFeature = {
-    index: '05',
+    index: '06',
     name: 'Learn AI',
     kicker: 'Field guides',
     status: 'Chapter 01 is open. The other six are a private preview: ask me for the code.',
