@@ -3,6 +3,7 @@ import { SectionLabel } from './Pieces'
 import Overtad from './Overtad'
 import Rfh from './Rfh'
 import Clouvel from './Clouvel'
+import HumanWeights from './HumanWeights'
 import Guides from './Guides'
 import Builds from './Builds'
 
@@ -20,6 +21,7 @@ export default function Work() {
                     <Overtad />
                     <Rfh />
                     <Clouvel />
+                    <HumanWeights />
                     <Guides />
                     <Builds />
                 </div>

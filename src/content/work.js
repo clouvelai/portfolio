@@ -130,8 +130,43 @@ export const clouvel = {
     ],
 }
 
-export const guidesFeature = {
+export const humanWeights = {
     index: '04',
+    name: 'Human Weights',
+    kicker: 'Game and AI benchmark',
+    status: 'Live · free sign-in',
+    tagline: 'A picture-clue game for people and AI, and a benchmark for how well they read each other.',
+    url: 'https://human-weights-production.up.railway.app/',
+    benchmark: 'https://human-weights-production.up.railway.app/benchmark',
+    shot: {
+        src: '/human-weights/board.webp',
+        mobileSrc: '/human-weights/board-mobile.webp',
+        alt: 'A Human Weights board of 19 illustrated hexes. The umbrella and the blue whale are pinned as targets and the clue typed below is \u201csoaked\u201d, for two tiles.',
+        caption: 'The clue-giver\u2019s side of a board. The umbrella and the whale are both targets, so the clue is \u201csoaked\u201d, for two. The guesser gets the word and the pictures, but not the key.',
+    },
+    body: [
+        'Two players share a board of illustrated hexes. One can see which tiles to find and gives a one-word clue. The other sees only the pictures and has to work out what they meant. Touch the Trojan Horse and the game is over. Your partner can be a friend beside you, the built-in AI or a frontier model.',
+        'The same rules make a test for vision models. A model gets the board as an image with no tile names on it, then plays both seats beside a fixed baseline partner. Outside agents can join over MCP, and in the blind arena your partner\u2019s identity stays hidden until the end.',
+    ],
+    stats: [
+        { value: '102', label: 'illustrated tiles, drawn for the game' },
+        { value: '8', label: 'vision models ready to play' },
+        { value: '2', label: 'seats every model is tested in' },
+    ],
+    axesTitle: 'human weights index',
+    axesMeta: 'share of the score',
+    axes: [
+        { name: 'Coordination', weight: 30, detail: 'Games won, targets cleared and turns used.' },
+        { name: 'Risk calibration', weight: 25, detail: 'Stays off the Trojan Horse, and is right as often as it expects to be.' },
+        { name: 'Visual grounding', weight: 20, detail: 'Plays well from the image, checked against a text version of the board.' },
+        { name: 'New partners', weight: 15, detail: 'Holds up with a partner that isn\u2019t a copy of itself.' },
+        { name: 'Rule adherence', weight: 10, detail: 'Legal moves on the first try, with speed and cost counted.' },
+    ],
+    stack: ['Next.js', 'TypeScript', 'MCP', 'OpenRouter', 'Supabase', 'Postgres', 'Railway'],
+}
+
+export const guidesFeature = {
+    index: '05',
     name: 'Learn AI',
     kicker: 'Field guides',
     status: 'Chapter 01 is open. The other six are a private preview: ask me for the code.',
